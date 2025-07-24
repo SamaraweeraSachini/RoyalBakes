@@ -6,6 +6,7 @@ const foodItemSchema = new mongoose.Schema({
   price: Number,
   image: String,
   category: String,
+  available: { type: Boolean, default: true }, // ✅ Added availability
   reviews: [
     {
       user: String,
