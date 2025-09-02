@@ -20,6 +20,8 @@ const orderSchema = new mongoose.Schema(
     paymentStatus: { type: String, default: "Pending" },
     paymentMethod: { type: String, default: "cash" },
     orderId: { type: String },
+    customerEmail: { type: String },
+    address: { type: String },  // You can keep or remove this field
   },
   { timestamps: true }
 );
